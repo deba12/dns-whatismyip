@@ -1,0 +1,7 @@
+network:
+    address: 0.0.0.0
+    port: 5353
+
+security:
+    rate_limit_window: 1
+    rate_limit_max_hits: 5

@@ -1,0 +1,25 @@
+{
+    "require": {
+        "php": "^8.4",
+        "ext-swoole": "*",
+        "ext-filter": "*",
+        "nette/neon": "^3.4",
+        "react/dns": "^1.14"
+    },
+    "scripts": {
+        "phpstan": "phpstan analyse --no-progress",
+        "psalm":   "psalm --no-progress",
+        "cs-fix":  "php-cs-fixer fix",
+        "cs-check": "php-cs-fixer fix --dry-run --diff",
+        "analyse": ["@phpstan", "@psalm", "@cs-check"]
+    },
+    "require-dev": {
+        "swoole/ide-helper": "^6.0",
+        "phpmd/phpmd": "^2",
+        "friendsofphp/php-cs-fixer": "*",
+        "vimeo/psalm": "7.0.0-beta19",
+        "phpstan/phpstan": "^2",
+        "roave/security-advisories": "dev-master",
+        "squizlabs/php_codesniffer": "4.0.1"
+    }
+}

@@ -1,0 +1,10 @@
+parameters:
+    level: 9
+    paths:
+        - dns.php
+    excludePaths:
+        - vendor
+    ignoreErrors:
+        # Swoole stubs are not available; calls on Swoole\Server/Table are safe at runtime
+        - '#Call to an undefined method Swoole\\#'
+        - '#Access to an undefined property Swoole\\#'
